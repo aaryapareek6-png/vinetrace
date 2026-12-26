@@ -1,0 +1,7 @@
+# Old copies made before each stage: Git keeps the history now.
+
+# Secrets and test passwords: never in Git.
+.env
+.env*.local
+
+node_modules/

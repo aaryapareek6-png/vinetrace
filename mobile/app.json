@@ -1,0 +1,68 @@
+{
+  "expo": {
+    "name": "VineTrace",
+    "slug": "vinetrace",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "Used to photograph vineyard plots and crop samples during a field survey.",
+        "NSLocationWhenInUseUsageDescription": "Used to record the GPS position of each field survey for traceability."
+      },
+      "bundleIdentifier": "com.example.vinetrace"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#33302E",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "CAMERA",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "CAMERA",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION"
+      ],
+      "package": "com.example.vinetrace",
+      "versionCode": 1
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-sqlite",
+      "@react-native-community/datetimepicker",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "VineTrace uses the camera to photograph vineyard plots and crop samples during a field survey."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "VineTrace records the GPS position of each field survey for traceability."
+        }
+      ],
+      "expo-font",
+      "expo-status-bar",
+      "expo-sharing",
+      "expo-secure-store"
+    ]
+  }
+}

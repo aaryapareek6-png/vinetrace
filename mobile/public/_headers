@@ -1,0 +1,10 @@
+# Cloudflare Pages headers for the web version (iPhones).
+# The offline database needs cross-origin isolation; Safari only accepts
+# require-corp (not credentialless, which the laptop dev server uses).
+/*
+  Cross-Origin-Opener-Policy: same-origin
+  Cross-Origin-Embedder-Policy: require-corp
+  Cross-Origin-Resource-Policy: same-origin
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  X-Frame-Options: DENY
